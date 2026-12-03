@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/crispyburgershop/static/css/main.f0b25367.css",
-    "main.js": "/crispyburgershop/static/js/main.334e15e8.js",
+    "main.js": "/crispyburgershop/static/js/main.f0ac3151.js",
     "static/js/488.33b2240a.chunk.js": "/crispyburgershop/static/js/488.33b2240a.chunk.js",
     "static/media/varient6.jpg": "/crispyburgershop/static/media/varient6.58613180b0e059ba8052.jpg",
     "static/media/varient2.jpg": "/crispyburgershop/static/media/varient2.47c4dfd3fd9be6337041.jpg",
@@ -13,11 +13,11 @@
     "static/media/varient4.jpg": "/crispyburgershop/static/media/varient4.c311c12460355973486f.jpg",
     "index.html": "/crispyburgershop/index.html",
     "main.f0b25367.css.map": "/crispyburgershop/static/css/main.f0b25367.css.map",
-    "main.334e15e8.js.map": "/crispyburgershop/static/js/main.334e15e8.js.map",
+    "main.f0ac3151.js.map": "/crispyburgershop/static/js/main.f0ac3151.js.map",
     "488.33b2240a.chunk.js.map": "/crispyburgershop/static/js/488.33b2240a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f0b25367.css",
-    "static/js/main.334e15e8.js"
+    "static/js/main.f0ac3151.js"
   ]
 }
