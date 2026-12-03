@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #171717;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Root Text Color */
+:root{
+  color: white;
+  
+}
+span{
+  color: orange;
+}

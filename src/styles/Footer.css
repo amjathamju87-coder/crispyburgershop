@@ -1,0 +1,47 @@
+.footer {
+  background: #111;
+  padding: 40px 8%;
+  text-align: center;
+}
+
+.footer h2 {
+  color: white;
+  font-size: 28px;
+}
+
+.footer h2 span {
+  color: #f5b82e;
+}
+
+.footer p {
+  color: #ccc;
+  margin: 15px 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #f5b82e;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  color: #f5b82e;
+  font-size: 23px;
+  margin: 25px 0;
+  cursor: pointer;
+}
+

@@ -1,0 +1,153 @@
+/* Navbar */
+.navbar {
+  width: 100%;
+  padding: 18px 7%;
+  background-color: #171717;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #333;
+}
+
+
+
+.logo h2 {
+
+  font-size: 25px;
+  margin: 0;
+}
+
+.logo p {
+  color: #f5b82e;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 6px;
+  font-weight: bold;
+  margin-bottom: 0;
+  line-height: 1.5;
+  margin-left: 6px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  position: relative;
+  font-weight: 500;
+  transition: color 0.3s ease, 
+}
+
+.nav-links a:hover {
+  color: #f5b82e;
+  
+}
+
+/* Order Now Button */
+.nav-button {
+  background-color: #f5b82e;
+  color: #171717;
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  border: 2px solid #f5b82e;
+}
+
+.nav-button:hover {
+  background-color: transparent;
+  color: #f5b82e;
+
+}
+
+/* Mobile Menu Icon */
+.menu-icon {
+  display: none;
+  color: #f5b82e;
+  font-size: 28px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-button {
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 25px 0;
+    background-color: #202020;
+    border-top: 1px solid #333;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 13px 4%;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  .nav-button {
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+
+  .menu-icon {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    gap: 20px;
+    padding: 22px 0;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+}
