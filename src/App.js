@@ -13,7 +13,8 @@ import "./App.css";
 
 function App() {
   return (
-    <BrowserRouter>
+        <BrowserRouter basename={process.env.PUBLIC_URL}>
+
 
       <Navbar />
 
@@ -25,7 +26,7 @@ function App() {
         <Route path="/contact" element={<Contact />} /> 
       </Routes>
 
-      {/* <Footer /> */}
+       <Footer />
 
     </BrowserRouter>
   );

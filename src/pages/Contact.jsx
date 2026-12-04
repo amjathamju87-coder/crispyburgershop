@@ -1,4 +1,6 @@
 
+import { useState } from "react";
+
 import {
   FaPhone,
   FaEnvelope,
@@ -10,10 +12,42 @@ import "../styles/Contact.css";
 
 function Contact() {
 
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    location: "",
+    message: ""
+  });
+
+  function handleChange(e) {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+
+    const whatsappMessage = `
+Hello CRISPY BURGER!
+
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Location: ${formData.location}
+
+Message: ${formData.message}
+    `;
+
+    const whatsappURL = `https://wa.me/919087971012?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappURL, "_blank");
+  }
+
   return (
     <section className="contact-section">
-
-      {/* Heading */}
 
       <div className="contact-heading">
         <p>CONTACT US</p>
@@ -28,11 +62,7 @@ function Contact() {
         </p>
       </div>
 
-      {/* Contact Container */}
-
       <div className="contact-container">
-
-        {/* Contact Information */}
 
         <div className="contact-info">
 
@@ -50,7 +80,6 @@ function Contact() {
 
           <div className="contact-item">
             <FaPhone />
-
             <div>
               <h3>Call Us</h3>
               <p>+91 9087971012</p>
@@ -59,7 +88,6 @@ function Contact() {
 
           <div className="contact-item">
             <FaEnvelope />
-
             <div>
               <h3>Email Us</h3>
               <p>crispyburger@gmail.com</p>
@@ -68,7 +96,6 @@ function Contact() {
 
           <div className="contact-item">
             <FaLocationDot />
-
             <div>
               <h3>Our Location</h3>
               <p>Tamil Nadu, India</p>
@@ -77,7 +104,6 @@ function Contact() {
 
           <div className="contact-item">
             <FaClock />
-
             <div>
               <h3>Opening Hours</h3>
               <p>Everyday: 10 AM - 10 PM</p>
@@ -86,11 +112,9 @@ function Contact() {
 
         </div>
 
-        {/* Contact Form */}
-
         <form
           className="contact-form"
-          onSubmit={(e) => e.preventDefault()}
+          onSubmit={handleSubmit}
         >
 
           <h2>Send Us a Message</h2>
@@ -101,49 +125,62 @@ function Contact() {
           </p>
 
           <div className="input-group">
-
             <label>Your Name</label>
-
             <input
               type="text"
+              name="name"
               placeholder="Enter your name"
+              value={formData.name}
+              onChange={handleChange}
               required
             />
-
           </div>
 
           <div className="input-group">
-
             <label>Email Address</label>
-
             <input
               type="email"
+              name="email"
               placeholder="Enter your email"
+              value={formData.email}
+              onChange={handleChange}
               required
             />
-
           </div>
 
           <div className="input-group">
-
             <label>Phone Number</label>
-
             <input
               type="tel"
+              name="phone"
               placeholder="Enter your phone number"
+              value={formData.phone}
+              onChange={handleChange}
+              required
             />
-
           </div>
 
           <div className="input-group">
+            <label>Your Location</label>
+            <input
+              type="text"
+              name="location"
+              placeholder="Enter your location"
+              value={formData.location}
+              onChange={handleChange}
+              required
+            />
+          </div>
 
+          <div className="input-group">
             <label>Your Message</label>
-
             <textarea
+              name="message"
               placeholder="Write your message here..."
+              value={formData.message}
+              onChange={handleChange}
               required
             ></textarea>
-
           </div>
 
           <button type="submit">

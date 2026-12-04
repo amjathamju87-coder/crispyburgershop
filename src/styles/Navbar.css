@@ -1,3 +1,4 @@
+
 /* Navbar */
 .navbar {
   width: 100%;
@@ -12,10 +13,7 @@
   border-bottom: 1px solid #333;
 }
 
-
-
 .logo h2 {
-
   font-size: 25px;
   margin: 0;
 }
@@ -44,12 +42,11 @@
   font-size: 16px;
   position: relative;
   font-weight: 500;
-  transition: color 0.3s ease, 
+  transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
   color: #f5b82e;
-  
 }
 
 /* Order Now Button */
@@ -68,7 +65,6 @@
 .nav-button:hover {
   background-color: transparent;
   color: #f5b82e;
-
 }
 
 /* Mobile Menu Icon */
@@ -104,19 +100,30 @@
   .nav-links {
     display: none;
     flex-direction: column;
-    align-items: center;
-    gap: 22px;
+    align-items: flex-start;
+    gap: 0;
     position: absolute;
     top: 100%;
     left: 0;
     width: 100%;
-    padding: 25px 0;
+    padding: 10px 5%;
     background-color: #202020;
     border-top: 1px solid #333;
   }
 
   .nav-links.active {
     display: flex;
+  }
+
+  .nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 17px 10px;
+    font-size: 16px;
+    border-bottom: 1px solid #383838;
+    text-align: left;
   }
 
 }
@@ -142,12 +149,13 @@
   }
 
   .nav-links {
-    gap: 20px;
-    padding: 22px 0;
+    gap: 0;
+    padding: 10px 4%;
   }
 
   .nav-links a {
     font-size: 15px;
+    padding: 16px 10px;
   }
 
 }
