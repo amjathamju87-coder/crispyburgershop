@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/crispyburgershop/static/css/main.cece56d0.css",
+    "main.js": "/crispyburgershop/static/js/main.568e2219.js",
+    "static/js/488.33b2240a.chunk.js": "/crispyburgershop/static/js/488.33b2240a.chunk.js",
+    "static/media/varient6.jpg": "/crispyburgershop/static/media/varient6.58613180b0e059ba8052.jpg",
+    "static/media/varient2.jpg": "/crispyburgershop/static/media/varient2.47c4dfd3fd9be6337041.jpg",
+    "static/media/aboutimg.jpg": "/crispyburgershop/static/media/aboutimg.50300827ad5dca7b72af.jpg",
+    "static/media/varient5.jpg": "/crispyburgershop/static/media/varient5.d4b33e267e8d59ded5cd.jpg",
+    "static/media/homeimg1.jpg": "/crispyburgershop/static/media/homeimg1.cd34f5fb5b5236897da8.jpg",
+    "static/media/varient1.jpg": "/crispyburgershop/static/media/varient1.f693157dcd09c093e033.jpg",
+    "static/media/varient3.jpg": "/crispyburgershop/static/media/varient3.3ee7d871a4db79125b9a.jpg",
+    "static/media/varient4.jpg": "/crispyburgershop/static/media/varient4.c311c12460355973486f.jpg",
+    "index.html": "/crispyburgershop/index.html",
+    "main.cece56d0.css.map": "/crispyburgershop/static/css/main.cece56d0.css.map",
+    "main.568e2219.js.map": "/crispyburgershop/static/js/main.568e2219.js.map",
+    "488.33b2240a.chunk.js.map": "/crispyburgershop/static/js/488.33b2240a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cece56d0.css",
+    "static/js/main.568e2219.js"
+  ]
+}

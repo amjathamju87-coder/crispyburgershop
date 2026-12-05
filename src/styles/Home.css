@@ -210,7 +210,9 @@
   }
 
   .price-tag {
-    left: 0;
+    position: absolute;
+    left: -7px;
+    padding: 10px 17x;
   }
 
 }

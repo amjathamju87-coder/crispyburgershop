@@ -162,7 +162,9 @@
   }
 
   .about-badge {
-    right: 5px;
+    position: absolute;
+    padding: 15px 17px;
+    right: -10px;
   }
 
 }
